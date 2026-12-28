@@ -1,0 +1,6 @@
+{
+  "name": "ShopEase",
+  "description": "A modern, responsive online shopping storefront for curated audio, home living, accessories, and everyday essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
